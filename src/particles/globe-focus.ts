@@ -26,8 +26,8 @@ export interface FocusTarget {
 
 type Listener = () => void;
 
-/** Sede por defecto: el mundo abre ya mirando a Italia (Roma). */
-export const DEFAULT_FOCUS: FocusTarget = { id: 'it', lat: 41.9, lon: 12.5 };
+/** Default office: the world opens already looking at the United Kingdom (London). */
+export const DEFAULT_FOCUS: FocusTarget = { id: 'uk', lat: 51.5074, lon: -0.1278 };
 
 let current: FocusTarget | null = DEFAULT_FOCUS;
 const listeners = new Set<Listener>();

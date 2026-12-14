@@ -4,9 +4,9 @@ import Image from 'next/image';
 import { useEffect, useState } from 'react';
 
 /**
- * Intro minimalista: solo el logo de Dinvbox Italia centrado sobre el
- * fondo #FEFEFE. Aparece con un fade-in suave y se retira tras 1.6s para
- * dejar ver el sitio (con el globo de fondo girando).
+ * Minimal intro: just the Dinvbox United Kingdom logo centred on the
+ * #FEFEFE background. It fades in softly and is removed after 1.6s to
+ * reveal the site (with the globe spinning in the background).
  */
 export function IntroLogo() {
   const [visible, setVisible] = useState(true);
@@ -34,8 +34,8 @@ export function IntroLogo() {
       aria-hidden="true"
     >
       <Image
-        src="/logos/italia.png"
-        alt="Dinvbox Italia"
+        src="/logos/reino-unido.png"
+        alt="Dinvbox United Kingdom"
         width={280}
         height={76}
         priority

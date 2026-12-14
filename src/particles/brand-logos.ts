@@ -12,5 +12,5 @@ export interface BrandLogo {
 }
 
 export const BRAND_LOGOS: readonly BrandLogo[] = [
-  { src: '/logos/italia.png', alt: 'dinvbox Italia', width: 1400, height: 381 },
+  { src: '/logos/reino-unido.png', alt: 'dinvbox United Kingdom', width: 1400, height: 382 },
 ];

@@ -2,17 +2,17 @@
 
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
-import { NAV, ENLACES, HERO } from '@/lib/contenido-italia';
+import { NAV, LINKS, HERO } from '@/lib/contenido-uk';
 
 /**
- * Barra de navegación con LIQUID GLASS de elise-web: capsula pill con
- * .glass (vidrio esmerilado con canto refractado), logo a la izquierda,
- * enlaces al centro, acciones a la derecha con .btn y .btn-primary.
+ * Navigation bar with LIQUID GLASS: pill capsule with
+ * .glass (frosted glass with a refracted edge), logo on the left,
+ * links in the centre, actions on the right with .btn and .btn-primary.
  *
- * Al hacer scroll hacia abajo se aparta (como en elise-web): el disparador
- * es la DIRECCIÓN del scroll, no la posición. Umbral de 10px para que el
- * rebote elástico de iOS no la haga parpadear, y los primeros 90px no la
- * esconden (ahí todavía se lee como parte de la portada).
+ * On scroll down it moves away: the trigger is the DIRECTION of the
+ * scroll, not the position. 10px threshold so the elastic bounce of
+ * iOS does not make it flicker, and the first 90px do not hide it
+ * (there it still reads as part of the cover).
  */
 export function SiteNav() {
   const [apartada, setApartada] = useState(false);
@@ -51,12 +51,12 @@ export function SiteNav() {
     >
       <nav
         className="glass mx-auto flex max-w-5xl items-center justify-between gap-2 rounded-[24px] px-4 py-2.5 sm:gap-4 sm:rounded-[var(--radius-pill)] sm:px-5 sm:py-3"
-        aria-label="Navigazione principale"
+        aria-label="Main navigation"
       >
-        <a href="#" aria-label="Dinvbox Web Italia — home" className="shrink-0">
+        <a href="#" aria-label="Dinvbox United Kingdom — home" className="shrink-0">
           <Image
-            src="/logos/italia.png"
-            alt="Dinvbox Italia"
+            src="/logos/reino-unido.png"
+            alt="Dinvbox United Kingdom"
             width={120}
             height={33}
             priority
@@ -67,21 +67,21 @@ export function SiteNav() {
         <div className="hidden items-center gap-1 md:flex">
           {NAV.map((s) => (
             <a
-              key={s.etichetta}
+              key={s.label}
               href={s.href}
               className="rounded-[var(--radius-pill)] px-4 py-2 text-[15px] text-[#1d1d1f]/70 transition-colors hover:bg-black/[0.04] hover:text-[#1d1d1f]"
             >
-              {s.etichetta}
+              {s.label}
             </a>
           ))}
         </div>
 
         <div className="flex items-center gap-2">
-          <a href={ENLACES.accedi} className="btn btn-glass hidden !px-5 !py-2.5 !text-[15px] sm:inline-flex">
-            Accedi
+          <a href={LINKS.logIn} className="btn btn-glass hidden !px-5 !py-2.5 !text-[15px] sm:inline-flex">
+            Log in
           </a>
-          <a href={ENLACES.creaAccount} className="btn btn-primary !px-4 !py-2 !text-[13px] sm:!px-5 sm:!py-2.5 sm:!text-[15px]">
-            {HERO.azione}
+          <a href={LINKS.createAccount} className="btn btn-primary !px-4 !py-2 !text-[13px] sm:!px-5 sm:!py-2.5 sm:!text-[15px]">
+            {HERO.cta}
           </a>
         </div>
       </nav>

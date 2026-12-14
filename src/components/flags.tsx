@@ -91,6 +91,4 @@ export function FlagUnitedKingdom() {
   );
 }
 
-export function FlagItaly() {
-  return <Tricolor dir="v" colors={['#009246', '#FFFFFF', '#CE2B37']} />;
-}
+

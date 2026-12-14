@@ -1,19 +1,19 @@
 import { IntroLogo } from '@/components/intro-logo';
-import { SiteItalia } from '@/components/site-italia';
+import { SiteUk } from '@/components/site-uk';
 
 /**
- * Página principal de Dinvbox Web Italia.
+ * Main page of Dinvbox Web UK.
  *
- * Flujo:
- *   1. Intro minimalista: solo el logo de Dinvbox Italia sobre fondo claro.
- *   2. El sitio web carga con el globo girando como background atenuado
- *      detrás de todo el contenido.
+ * Flow:
+ *   1. Minimal intro: just the Dinvbox UK logo on a light background.
+ *   2. The website loads with the globe spinning as a dimmed background
+ *      behind all the content.
  */
 export default function Page() {
   return (
     <main className="relative">
       <IntroLogo />
-      <SiteItalia />
+      <SiteUk />
     </main>
   );
 }

@@ -1,7 +1,9 @@
-# dinvbox-web
+# dinvbox-web-uk
 
-Landing de **dinvbox.com**: un mundo de partículas plateado sobre blanco, con
-el logotipo de la marca encima y la franja de sedes al pie.
+Landing de **dinvbox.co.uk** (edición Reino Unido, en inglés británico): un
+mundo de partículas plateado sobre blanco, con el logotipo de la marca encima
+y la franja de sedes al pie. La sede por defecto del globo es Londres
+(51.5074, -0.1278).
 
 Stack calcado de `elise-web`: Next.js 15 (App Router), React 19, TypeScript,
 Tailwind v4 con variables CSS, pnpm y Node 22.
@@ -94,8 +96,10 @@ normal el signo puede quedarse solo al final de la línea.
 
 ### Los logotipos
 
-Cinco: holding, España, Italia, República Dominicana y Reino Unido
-(`assets/logos/`). Las fuentes no son homogéneas — unas vienen sobre blanco
+El ciclo de esta edición usa el logotipo de Reino Unido
+(`assets/logos/reino-unido.svg`); los demás (holding, España, República
+Dominicana, México, Países Bajos) quedan en `assets/logos/` para futuras
+ediciones. Las fuentes no son homogéneas — unas vienen sobre blanco
 opaco y otras transparentes pero con una placa blanca suelta tras el rótulo —
 así que el recorte trata como fondo **tanto lo transparente como lo casi
 blanco**, y el relleno atraviesa ambos.
@@ -144,8 +148,8 @@ pnpm assets:gen     # máscara de continentes + logotipos + favicon
 
 Los tres logotipos vienen sobre blanco opaco. `scripts/gen-logos.mjs` lo
 recorta por **flood fill desde el borde**, no por keying de color: así
-desaparece solo el blanco exterior y se conservan la banda blanca de la bandera
-italiana, el tramo claro de la barra del holding y las contraformas de la `d`,
+desaparece solo el blanco exterior y se conservan las aspas blancas de la Union
+Jack, el tramo claro de la barra del holding y las contraformas de la `d`,
 la `o` y la `b`.
 
 ## Seguridad

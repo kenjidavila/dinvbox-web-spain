@@ -1,66 +1,66 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
-import { COPYRIGHT, PIEDE } from '@/lib/contenido-italia';
+import { COPYRIGHT, FOOTER } from '@/lib/contenido-uk';
 
 export const metadata: Metadata = {
-  title: 'Note legali · Dinvbox Italia',
+  title: 'Legal notices · Dinvbox United Kingdom',
   description:
-    'Aviso legal, termini di servizio, recesso e rimborso, privacy (GDPR) e cookie di Dinvbox Italia.',
+    'Legal notice, terms of service, cancellation and refund, privacy (UK GDPR) and cookies of Dinvbox United Kingdom.',
 };
 
 /**
- * Cada sección tiene su ancla propia (`id`): el footer enlaza a /legal#termini,
- * /legal#privacy, /legal#cookie, /legal#recesso y /legal#avviso.
- * Para publicar una sección nueva basta añadir un objeto al array.
+ * Each section has its own anchor (`id`): the footer links to /legal#terms,
+ * /legal#privacy, /legal#cookie, /legal#withdrawal and /legal#notice.
+ * To publish a new section, just add an object to the array.
  */
 const sections: { id: string; title: string; body: string[] }[] = [
   {
-    id: 'avviso',
-    title: 'Aviso legal',
+    id: 'notice',
+    title: 'Legal notice',
     body: [
-      'In ottemperanza al D.Lgs. 70/2003 (attuazione della direttiva 2000/31/CE sul commercio elettronico) e alla L. 62/2001, si comunicano i dati identificativi del prestatore del servizio:',
-      'Denominazione sociale: Dinvbox Holding S.L. · Sede legale: Madrid (Spagna) · P.IVA italiana: da asignar (in corso di registrazione) · PEC: info@pec.dinvbox.it · Email: contatti@dinvbox.it · Tel.: +39 06 1234 5678.',
-      'Dinvbox Italia è il sito e il servizio SaaS di fatturazione elettronica e ERP del gruppo Dinvbox, con server e dati ospitati in Unione Europea (VPS Hetzner, Germania).',
-      'L\'accesso e l\'uso del sito implicano l\'accettazione dei Termini di servizio e della Privacy. Ci riserviamo di aggiornare questi documenti; le modifiche rilevanti vengono comunicate con almeno 30 giorni di preavviso via email.',
+      'Pursuant to the Electronic Commerce (EC Directive) Regulations 2002 and the Companies Act 2006, the identifying details of the service provider are published as follows:',
+      'Company name: DINVBOX INTERNATIONAL LTD · Company number: 16137759 · Registered office: 124 City Road, London, United Kingdom, EC1V 2NX · Email: contact@dinvbox.co.uk · Tel.: +44 20 7946 0958. The company is registered with Companies House (find-and-update.company-information.service.gov.uk/company/16137759) and was incorporated on 16 December 2024.',
+      'Dinvbox United Kingdom is the website and SaaS e-invoicing and ERP service of the Dinvbox group, with servers and data hosted in the United Kingdom.',
+      'Access to and use of the site implies acceptance of the Terms of Service and the Privacy Notice. We reserve the right to update these documents; material changes are communicated at least 30 days in advance by email.',
     ],
   },
   {
-    id: 'termini',
-    title: 'Termini di servizio',
+    id: 'terms',
+    title: 'Terms of service',
     body: [
-      'Dinvbox è un software gestionale con fatturazione elettronica (SdI) integrata. Non sostituisce il commercialista: le Tax e le scadenze fiscali restano responsabilità dell\'utente, che deve verificare i dati prima dell\'invio allo SdI.',
-      'L\'account si crea con email e password e richiede il pagamento di un piano (Starter, Contabilità o Business) tramite Stripe. I prezzi sono in euro, IVA esclusa: l\'IVA italiana viene calcolata e aggiunta automaticamente al checkout. Il ciclo annuale si addebita in un\'unica soluzione; quello mensile ogni mese.',
-      'Puoi cambiare piano o ciclo da «Mi cuenta»; le modifiche si applicano al ciclo successivo e l\'eventuale ampliamento viene prorated. Puoi cancellare la sottoscrizione in qualsiasi momento dal portale Stripe: l\'accesso resta attivo fino alla fine del periodo già pagato.',
-      'In caso di mancato pagamento, Stripe riprova il addebito e ti avvisiamo via email; dopo il periodo di grazia indicato nelle condizioni, la sottoscrizione viene sospesa e i dati conservati per 90 giorni, durante i quali puoi esportarli.',
-      'Il servizio viene fornito «così com\'è». Dinvbox non è responsabile di danni indiretti derivanti dall\'uso del software, nei limiti di legge.',
+      'Dinvbox is accounting software with integrated e-invoicing. It does not replace your accountant: taxes and filing deadlines remain the user\'s responsibility, and the user must verify the data before submitting VAT returns to HMRC via Making Tax Digital (MTD) compatible software.',
+      'The account is created with email and password and requires payment of a plan (Starter, Accounting or Business) via Stripe. Prices are in pounds sterling, VAT excluded: UK VAT is calculated and added automatically at checkout. The annual cycle is charged in a single instalment; the monthly cycle every month.',
+      'You can change plan or cycle from "My account"; changes apply from the next cycle and any upgrade is prorated. You can cancel the subscription at any time from the Stripe portal: access remains active until the end of the period already paid.',
+      'In the event of non-payment, Stripe retries the charge and we notify you by email; after the grace period set out in the conditions, the subscription is suspended and data is kept for 90 days, during which you can export it.',
+      'The service is provided "as is". Dinvbox is not liable for indirect damages arising from the use of the software, within the limits of the law.',
     ],
   },
   {
-    id: 'recesso',
-    title: 'Recesso e rimborso',
+    id: 'withdrawal',
+    title: 'Cancellation and refund',
     body: [
-      'Ai sensi del D.Lgs. 206/2005 (Codice del consumo), se sei un consumatore hai diritto di recesso entro 14 giorni dall\'acquisto, senza indicarne il motivo, scrivendo a contatti@dinvbox.it.',
-      'Il rimborso viene elaborato con lo stesso metodo di pagamento usato, entro 14 giorni dal recesso. Se hai già usato il servizio (emesso fatture, creato l\'ERP), il recesso può essere limitato alle somme non ancora utilizzate, secondo quanto previsto dalla normativa sui servizi digitali.',
-      'Per i clienti business (P.IVA) valgono le condizioni contrattuali del piano sottoscritto.',
+      'Under the Consumer Rights Act 2015, if you are a consumer you have the right to cancel within 14 days of the purchase, without giving any reason, by writing to contact@dinvbox.co.uk.',
+      'The refund is processed using the same payment method used for the purchase, within 14 days of the cancellation. If you have already used the service (issued invoices, created the ERP), the right of cancellation may be limited to the amounts not yet used, as provided for digital services under the applicable law.',
+      'For business customers (VAT-registered), the contractual conditions of the subscribed plan apply.',
     ],
   },
   {
     id: 'privacy',
-    title: 'Privacy (GDPR)',
+    title: 'Privacy (UK GDPR)',
     body: [
-      'Titolare del trattamento: Dinvbox Holding S.L. (contatti@dinvbox.it). Responsabile della protezione dei dati (DPO): dpo@dinvbox.it.',
-      'Trattiamo i dati dell\'account (email, ragione sociale, P.IVA, dati di fatturazione) per erogare il servizio, adempiere agli obblighi fiscali e contabili e gestire i pagamenti. Base giuridica: esecuzione del contratto e obblighi legali (art. 6.1.b e 6.1.c GDPR).',
-      'I dati delle fatture elettroniche transitano verso lo SdI tramite l\'intermediario autorizzato InvoiceTronic; le notifiche tornano ai siti dei clienti via webhook firmato. I dati sono ospitati in UE (Hetzner, Germania) e non vengono trasferiti fuori dall\'UE senza garanzie adeguate.',
-      'Hai diritto di accesso, rettifica, cancellazione, limitazione, portabilità e opposizione (artt. 15-22 GDPR). Puoi esercitarli da «Mi cuenta» (sezione GDPR) o scrivendo a dpo@dinvbox.it. Hai inoltre diritto di reclamo al Garante per la protezione dei dati personali (garanteprivacy.it).',
+      'Data controller: DINVBOX INTERNATIONAL LTD (contact@dinvbox.co.uk). Data Protection Officer (DPO): dpo@dinvbox.co.uk.',
+      'We process account data (email, company name, VAT number, invoicing data) to provide the service, comply with tax and accounting obligations and manage payments. Legal basis: performance of the contract and legal obligations (art. 6(1)(b) and 6(1)(c) UK GDPR).',
+      'E-invoices are exchanged via the PEPPOL network in PEPPOL BIS Billing 3.0 format (mandatory for VAT-registered businesses from 1 April 2029); VAT returns are submitted to HMRC through MTD-compatible software. Data is hosted in the United Kingdom and is not transferred outside the UK without adequate safeguards.',
+      'You have the right of access, rectification, erasure, restriction, portability and objection (arts. 15-22 UK GDPR and Data Protection Act 2018). You can exercise them from "My account" (privacy section) or by writing to dpo@dinvbox.co.uk. You also have the right to lodge a complaint with the Information Commissioner\'s Office (ICO, ico.org.uk).',
     ],
   },
   {
     id: 'cookie',
-    title: 'Cookie',
+    title: 'Cookies',
     body: [
-      'Questo sito usa solo cookie tecnici necessari al funzionamento (sessione, preferenze di lingua) e, previo consenso, cookie analitici anonimizzati. Non usiamo cookie di profilazione pubblicitaria di terzi.',
-      'Puoi gestire o revocare il consenso in qualsiasi momento dalla pagina di preferenze cookie (link in calce) o dalle impostazioni del navegador.',
-      'Il portale app.dinvbox.it usa cookie di sessione per l\'accesso e la navigazione multi-tenant; senza di essi il login non funziona.',
+      'This site only uses technical cookies required for it to work (session, language preferences) and, with your prior consent, anonymised analytics cookies. We do not use third-party advertising profiling cookies.',
+      'You can manage or withdraw your consent at any time from the cookie preferences page (link in the footer) or from your browser settings.',
+      'The app.dinvbox.co.uk portal uses session cookies for access and multi-tenant navigation; without them, login does not work.',
     ],
   },
 ];
@@ -74,19 +74,19 @@ export default function LegalPage() {
             DINVBOX
           </Link>
           <Link href="/" className="text-sm text-black/60 hover:text-black">
-            ← Torna al sito
+            ← Back to the site
           </Link>
         </div>
       </header>
       <div className="mx-auto max-w-4xl px-5 py-12">
-        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">Note legali</p>
+        <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#C8102E]">Legal notices</p>
         <h1 className="mt-2 text-3xl font-semibold tracking-tight text-[#0B376D] sm:text-4xl">
-          Termini, privacy e cookie
+          Terms, privacy and cookies
         </h1>
         <p className="mt-3 text-sm text-black/60">
-          Ultimo aggiornamento: dicembre 2026. Sezioni: aviso legal, termini, recesso, privacy, cookie.
+          Last updated: December 2026. Sections: legal notice, terms, cancellation, privacy, cookies.
         </p>
-        <nav className="mt-6 flex flex-wrap gap-2" aria-label="Sezioni legali">
+        <nav className="mt-6 flex flex-wrap gap-2" aria-label="Legal sections">
           {sections.map((s) => (
             <a
               key={s.id}
@@ -108,7 +108,7 @@ export default function LegalPage() {
           </section>
         ))}
         <footer className="mt-14 border-t border-black/10 pt-6 text-xs uppercase tracking-[0.16em] text-black/40">
-          {COPYRIGHT} · {PIEDE.datiLegali}
+          {COPYRIGHT} · {FOOTER.legalData}
         </footer>
       </div>
     </main>

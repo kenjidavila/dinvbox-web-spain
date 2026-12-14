@@ -67,7 +67,7 @@ function silhouette(d: number): number {
 
 /**
  * Distancia final del zoom: 1.08 da una silueta de ~0.4, o sea el globo
- * mide ~2.5x el lado menor de la pantalla. Italia (unos 15° de ancho)
+ * mide ~2.5x el lado menor de la pantalla. El Reino Unido (unos 15° de ancho)
  * llena sobradamente el lienzo sin deformar las particulas: el shader
  * ya compensa la perspectiva con persp = (cameraZ-1)/denom.
  */
@@ -77,7 +77,7 @@ const ZOOM_START_Z = CAMERA_Z;
 /** Tau del zoom absorbente (segundos). Lento para que se sienta el viaje. */
 const ZOOM_TAU = 1.3;
 /**
- * Tau de la explosion de particulas al llegar a Italia: las particulas
+ * Tau de la explosion de particulas al llegar a Londres: las particulas
  * se dispersan desde la superficie hacia fuera de la pantalla.
  */
 const BURST_TAU = 0.8;
@@ -166,7 +166,7 @@ const DPR_CAP = 3;
  */
 function measuredQuality(): Quality {
   // Siempre 'extreme': densidad extrema (gridStep 0.25°). Al hacer zoom a
-  // Italia necesitamos la trama mas fina posible para que el mundo se lea
+  // Londres necesitamos la trama mas fina posible para que el mundo se lea
   // nitido y denso, sin deformarse al acercarse.
   return 'extreme';
 }
@@ -189,7 +189,7 @@ export interface GlobeCanvasProps {
   calm?: boolean;
   /** Se invoca una vez cuando el zoom absorbente y la explosion terminan. */
   onZoomDone?: () => void;
-  /** Salta la animación: va directo al estado final (logo visible, globo en Italia). */
+  /** Salta la animación: va directo al estado final (logo visible, globo en Londres). */
   skipAnimation?: boolean;
   /** Sin zoom absorbente: el globo solo gira libre, sin acercarse. Para usarlo de background. */
   noZoom?: boolean;
@@ -438,7 +438,7 @@ export function GlobeCanvas({
         if (noZoomRef.current) {
           // Solo gira libre, sin acercarse
         } else {
-        // ── Zoom absorbente hacia Italia en ALTA CALIDAD ──────────────
+        // ── Zoom absorbente hacia Londres en ALTA CALIDAD ──────────────
         // La camara se acerca de 3.05 a 1.08. Las particulas NO se deforman:
         // el shader compensa la perspectiva con persp=(cameraZ-1)/denom, asi
         // que los puntos siguen siendo circulos perfectos a cualquier distancia.
@@ -447,7 +447,7 @@ export function GlobeCanvas({
         // Progreso del zoom 0..1 (lineal en logaritmo de distancia)
         s.zoomT = Math.min(1, (Math.log(ZOOM_START_Z / s.cameraZ)) / Math.log(ZOOM_START_Z / ZOOM_TARGET_Z));
 
-        // ── Explosion de particulas al llegar a Italia ─────────────────
+        // ── Explosion de particulas al llegar a Londres ─────────────────
         // Cuando el zoom llega al 96%, las particulas "estallan": se
         // dispersan desde la superficie hacia fuera de la pantalla.
         if (s.zoomT >= BURST_AT && prevZoomT < 1) {

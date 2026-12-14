@@ -29,10 +29,9 @@ export interface Claim {
  * logotipo en el ciclo —frances, aleman y luxemburgues—: cuando alguna se de de
  * alta, su leyenda ya esta escrita y basta con apuntar a ella.
  *
- * Nota de registro: el castellano, el italiano y el neerlandes tratan de TU, y
- * el frances, el aleman y el luxemburgues de USTED. Es como vinieron; no se ha
- * tocado, pero conviene saberlo porque el saludo ("Bist du bereit?") si tutea
- * en todas.
+ * Note on register: Spanish and Dutch use the informal "you", French, German
+ * and Luxembourgish the formal one. They came like that; not touched, but worth
+ * knowing because the greeting ("Bist du bereit?") is informal in all of them.
  */
 export const CLAIMS = {
   /** Ingles internacional: holding y Reino Unido. */
@@ -56,11 +55,6 @@ export const CLAIMS = {
     lead: 'Herramientas para hacer crecer tu negocio y tomar el control de tus impuestos.',
     tail: 'Facturando electrónicamente desde 2009, antes de que fuera obligatorio.',
     ask: '¿Listo para tomar el control?',
-  },
-  it: {
-    lead: 'Basta aspettare: emetti, ricevi, contabilizzi. Chiudi il mese senza fogli di calcolo.',
-    tail: 'Fatturiamo elettronicamente dal 2009, prima che fosse obbligatorio. Per partite IVA e piccole imprese.',
-    ask: 'Pronto a vedere i tuoi numeri chiari?',
   },
   nl: {
     lead: 'Tools om je bedrijf te laten groeien en grip te krijgen op je belastingen.',
@@ -112,7 +106,7 @@ export interface BrandIdentity {
    * Son DOS y no tres porque el del medio es blanco y la pagina tambien: el
    * tramo central no se pinta, se deja de fondo. Es lo mismo que hace el
    * subrayado de los logotipos, y lo que hace la referencia con la bandera
-   * italiana — un trazo verde, un hueco y un trazo rojo.
+   * de la Union Jack — un trazo azul, un hueco y un trazo rojo.
    */
   rule: readonly [string, string];
   /**
@@ -130,8 +124,8 @@ export interface BrandIdentity {
 export const DINVBOX_BLUE = '#0C376C';
 
 /**
- * Indexado igual que `BRAND_LOGOS`: holding, Espana, Italia, Paises Bajos,
- * Rep. Dominicana, Reino Unido, Mexico.
+ * Indexado igual que `BRAND_LOGOS`: Reino Unido (esta edicion), y despues
+ * holding, Espana, Paises Bajos, Rep. Dominicana y Mexico cuando se den de alta.
  *
  * Anadir un pais pide su fichero de logotipo en `assets/logos/`, darlo de alta
  * en `scripts/gen-logos.mjs` y anadir aqui su entrada — el ciclo sale solo a
@@ -145,12 +139,12 @@ export const DINVBOX_BLUE = '#0C376C';
  */
 export const BRAND_IDENTITIES: readonly BrandIdentity[] = [
   {
-    // Italia.
-    phrases: [{ question: 'Sei pronto?', greeting: 'Benvenuto' }],
+    // United Kingdom.
+    phrases: [{ question: 'Ready?', greeting: 'Welcome' }],
     phraseSeconds: 12,
-    accent: '#009246',
-    rule: ['#009246', '#CE2B37'] as const,
-    claim: CLAIMS.it,
+    accent: '#C8102E',
+    rule: ['#012169', '#C8102E'] as const,
+    claim: CLAIMS.en,
   },
 ];
 

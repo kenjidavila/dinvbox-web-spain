@@ -73,8 +73,8 @@ export function Hero({ onZoomDone, skipAnimation = false }: { onZoomDone?: () =>
   const [zoomDone, setZoomDone] = useState(false);
   const currentRef = useRef(0);
   const reduced = useReducedMotion();
-  // En Dinvbox Web Italia el mundo hace zoom absorbente hacia Italia.
-  // El logo aparece solo cuando el zoom y la explosion terminan.
+  // In Dinvbox Web UK the world does an absorbing zoom towards London.
+  // The logo only appears once the zoom and the burst are over.
   const focused = !zoomDone;
 
   // Referencia estable: si cambiara en cada render, el lienzo reiniciaria su

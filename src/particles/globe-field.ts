@@ -137,7 +137,7 @@ export type Quality = keyof typeof QUALITY_PRESETS;
  * Con el -35 anterior el centro del disco caia en mitad del Atlantico y el
  * mundo se abria enseñando un vacio.
  */
-export const INITIAL_LONGITUDE = 12.5;
+export const INITIAL_LONGITUDE = -0.1278;
 
 /** Numero de floats por particula dentro del buffer entrelazado. */
 export const GLOBE_STRIDE = 6;

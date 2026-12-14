@@ -37,24 +37,24 @@ const bodoni = Bodoni_Moda({
   variable: '--font-display-loaded',
 });
 
-const SITE_TITLE = 'Dinvbox';
+const SITE_TITLE = 'Dinvbox United Kingdom';
 const SITE_DESCRIPTION =
-  'Basta aspettare: emetti, ricevi, contabilizzi. Chiudi il mese senza fogli di calcolo.';
+  'Stop waiting: issue, receive, record. Close the month without spreadsheets.';
 
 export const metadata: Metadata = {
-  metadataBase: new URL('https://dinvbox.com'),
+  metadataBase: new URL('https://dinvbox.co.uk'),
   title: SITE_TITLE,
   description: SITE_DESCRIPTION,
   openGraph: {
     type: 'website',
-    locale: 'it_IT',
+    locale: 'en_GB',
     siteName: 'Dinvbox',
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    url: 'https://dinvbox.com',
+    url: 'https://dinvbox.co.uk',
   },
   twitter: { card: 'summary_large_image', title: SITE_TITLE, description: SITE_DESCRIPTION },
-  alternates: { canonical: 'https://dinvbox.com' },
+  alternates: { canonical: 'https://dinvbox.co.uk' },
 };
 
 export const viewport: Viewport = {
@@ -75,7 +75,7 @@ export default async function RootLayout({ children }: { children: ReactNode }) 
   await headers();
 
   return (
-    <html lang="it" className={`${bodoni.variable} ${inter.variable}`}>
+    <html lang="en-GB" className={`${bodoni.variable} ${inter.variable}`}>
       <body>{children}</body>
     </html>
   );

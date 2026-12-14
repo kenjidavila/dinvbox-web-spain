@@ -4,7 +4,7 @@
 //
 // Las fuentes (assets/logos/) vienen sobre blanco OPACO, asi que hay que
 // recortarlo. Un keying "todo lo blanco a transparente" no vale: se comeria
-// la banda blanca de la bandera italiana, el tramo claro de la barra del
+// las aspas blancas de la Union Jack, el tramo claro de la barra del
 // holding y las contraformas de la 'd', la 'o' y la 'b'. Por eso el blanco se
 // elimina por FLOOD FILL desde el borde: solo desaparece el blanco EXTERIOR,
 // conectado al marco de la imagen. El blanco encerrado dentro del dibujo se
@@ -33,7 +33,7 @@ const WHITE_CUTOFF = 232;
 
 // Los SVG de pais comparten encaje: el disco cae siempre en el mismo sitio
 // del lienzo 1920x1080. En coordenadas relativas, medido sobre los que el
-// detector SI acierta (Espana, Italia, Reino Unido).
+// detector SI acierta (Espana, Reino Unido).
 const DISC_SVG_PAIS = { cx: 0.7521, cy: 0.5, r: 0.078 };
 
 // Tramo BLANCO del subrayado mexicano, en coordenadas relativas del lienzo.
@@ -52,7 +52,6 @@ const BAR_BLANCA_MEXICO = { x0: 0.205, y0: 0.688, x1: 0.393, y1: 0.713 };
 const LOGOS = [
   { src: 'holding.jpg', out: 'holding.png', label: 'dinvbox HOLDING S.A.' },
   { src: 'espana.svg', out: 'espana.png', label: 'dinvbox España' },
-  { src: 'italia.png', out: 'italia.png', label: 'dinvbox Italia' },
   {
     src: 'paises-bajos.svg',
     out: 'paises-bajos.png',
@@ -153,7 +152,7 @@ function floodFillExterior(data, width, height, channels, disc, keep = []) {
  * su disco en cuatro cuadrantes inconexos, y el mayor de ellos es solo un
  * cuarto del circulo. Por eso se toma el mayor como semilla y se le unen los
  * fragmentos que caen CERCA — los otros cuadrantes, las dos mitades de la
- * bandera italiana, las estrellas de la europea.
+ * de la Union Jack, las estrellas de la europea.
  *
  * Se descartan antes las barras del pie, que tambien son rojas o verdes pero
  * son largas y planas, y el punto rojo de la 'i', que queda lejos del disco.

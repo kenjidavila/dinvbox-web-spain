@@ -49,9 +49,9 @@ void main() {
   // pieza son las viajeras, que van aparte.
   vec3 pos = aPos;
 
-  // ── Explosion: al llegar a Italia las particulas se dispersan ──────
+  // ── Explosion: al llegar a Londres las particulas se dispersan ──────
   // Cada particula sale radialmente desde el centro de la esfera hacia
-  // fuera, como si Italia estallara. El desplazamiento es proporcional
+  // fuera, como si el Reino Unido estallara. El desplazamiento es proporcional
   // a uBurst (0..1) y a la semilla de la particula para que no salen todas
   // igual. Las del limbo (nz bajo) se mueven mas: son las que primero
   // desaparecen de la pantalla.
