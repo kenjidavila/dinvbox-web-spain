@@ -1,13 +1,27 @@
 import { HERO, LINKS, LABELS } from '@/lib/contenido-uk';
+import { GlobeCanvas } from '@/particles';
 
 /**
  * Hero with the layout of the main site: pill capsule on top (in SiteNav),
  * big centred headline with display tracking, lead paragraph, buttons
  * .btn-primary + .btn-glass with a glass edge, mono labels in the corners.
+ * Behind it, the particle globe from the main dinvbox-web repo, heavily muted.
  */
 export function SiteHero() {
   return (
     <header className="relative flex min-h-[100svh] flex-col items-center justify-center overflow-hidden px-5 pb-16 pt-24 text-center sm:min-h-[100vh] sm:px-6 sm:pb-20 sm:pt-24">
+      {/* Particle globe as a subtle hero background */}
+      <div
+        className="pointer-events-none absolute inset-0 z-0 opacity-[0.5] [mask-image:radial-gradient(ellipse_75%_65%_at_50%_55%,black_35%,transparent_78%)]"
+        aria-hidden="true"
+      >
+        {/* Shifted down so the nav does not clip its top */}
+        <div className="absolute inset-0 translate-y-[5%]">
+          <GlobeCanvas logoCount={1} revolutionSeconds={140} logoSeconds={140} calm noZoom />
+        </div>
+      </div>
+
+      <div className="relative z-10 flex w-full flex-col items-center">
       <h1
         className="max-w-4xl text-balance font-[family-name:var(--sans)] text-[clamp(2rem,8vw,3rem)] font-semibold leading-[var(--lh-display)] tracking-[var(--tracking-display)] text-[#1d1d1f]"
         style={{ fontSize: 'clamp(2.5rem, 7vw, var(--fs-display-1))' }}
@@ -45,6 +59,7 @@ export function SiteHero() {
       <div className="pointer-events-none absolute bottom-8 right-5 sm:bottom-10 sm:right-8 hidden text-right font-[family-name:var(--mono)] text-[10px] uppercase tracking-[0.2em] text-[#1d1d1f]/40 md:block">
         <span className="block">{LABELS.office}</span>
         <span className="block">{LABELS.status}</span>
+      </div>
       </div>
     </header>
   );

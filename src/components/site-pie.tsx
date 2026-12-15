@@ -1,14 +1,24 @@
 import Image from 'next/image';
 import { COPYRIGHT, FOOTER } from '@/lib/contenido-uk';
+import { GlobeCanvas } from '@/particles';
 
 /**
  * Footer with the United Kingdom logo, link columns and contact details.
  * Dark brand-blue background, white text — like the liquid glass bar.
+ * At the very bottom, the particle globe peeks out (top arc), very subtle.
  */
 export function SiteFooter() {
   return (
-    <footer className="bg-[#081835] text-white" id="contact">
-      <div className="mx-auto max-w-6xl px-5 py-12 sm:px-6 sm:py-16">
+    <footer className="relative overflow-hidden bg-[#081835] text-white" id="contact">
+      <div
+        className="pointer-events-none absolute inset-x-0 bottom-0 z-0 h-[240px] opacity-[0.12] [mask-image:linear-gradient(to_bottom,transparent,black_55%)] sm:h-[300px]"
+        aria-hidden="true"
+      >
+        <div className="absolute left-1/2 top-[130px] h-[520px] w-[520px] -translate-x-1/2 sm:top-[160px] sm:h-[640px] sm:w-[640px]">
+          <GlobeCanvas logoCount={1} revolutionSeconds={120} logoSeconds={120} calm noZoom />
+        </div>
+      </div>
+      <div className="relative mx-auto max-w-6xl px-5 py-12 sm:px-6 sm:py-16">
         <div className="flex flex-col gap-10 md:flex-row md:items-start md:justify-between">
           <div className="max-w-xs">
             <Image
